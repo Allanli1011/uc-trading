@@ -1,31 +1,31 @@
 # UC Paper-Trading Live Track
 
-_Last update_: `2026-11-28 03:51 UTC`
+_Last update_: `2026-12-01 10:38 UTC`
 
 ## Latest signal
 
-- **As-of close**: `2026-11-27 00:00:00` (close = `6.6640`)
-- **Effective trading day**: `2026-11-30 00:00:00`
-- **Composite signal**: `+0.9072`
-- **Target position**: `+0.8840`  (LONG)
+- **As-of close**: `2026-11-30 00:00:00` (close = `6.6640`)
+- **Effective trading day**: `2026-12-01 00:00:00`
+- **Composite signal**: `+1.3533`
+- **Target position**: `+1.0000`  (LONG)
 - **In market**: `True`
 - **Deadband**: threshold=`0.2`, mode=`soft`
 
 ## Live performance
 
-- **Signals recorded**: 116
-- **Trading days observed**: 133 (since 2026-05-27)
+- **Signals recorded**: 117
+- **Trading days observed**: 134 (since 2026-05-27)
 - **Cumulative return**: `-0.93%`
-- **Annualised return**: `-1.75%`
+- **Annualised return**: `-1.74%`
 - **Annualised volatility**: `1.10%`
 - **Sharpe ratio**: `-1.60`
-- **Sortino ratio**: `-2.14`
+- **Sortino ratio**: `-2.13`
 - **Max drawdown**: `-1.54%`
-- **Calmar**: `-1.14`
-- **Win rate (non-flat days)**: `32.4%`
+- **Calmar**: `-1.13`
+- **Win rate (non-flat days)**: `32.1%`
 - **Best day**: `+0.2917%`
 - **Worst day**: `-0.1943%`
-- **In-market fraction**: `89.5%`
+- **In-market fraction**: `89.6%`
 
 ## Active factor set
 
