@@ -1,17 +1,17 @@
 {
-  "as_of_date": "2026-12-07",
-  "effective_date": "2026-12-08",
-  "uc_proxy_close": 6.670100212097168,
-  "composite_signal": 1.794035499504861,
+  "as_of_date": "2026-12-08",
+  "effective_date": "2026-12-09",
+  "uc_proxy_close": 6.666100025177002,
+  "composite_signal": 1.494904730852418,
   "position_target": 1.0,
   "signal_threshold": 0.2,
   "deadband_mode": "soft",
   "in_market": true,
-  "computed_at_utc": "2026-12-08T07:33:56Z",
-  "z_dxy_momentum": 1.6924615808104628,
-  "z_copper_momentum": -2.3795350994050466,
-  "z_vix_change": 0.3785114098146442,
-  "z_rate_diff_level": 2.142189278916448,
-  "z_gold_momentum": -1.0116508418121084,
-  "z_bitcoin_momentum": -2.9132849255532665
+  "computed_at_utc": "2026-12-09T06:37:24Z",
+  "z_dxy_momentum": 1.3656750018354948,
+  "z_copper_momentum": -1.9894219144870813,
+  "z_vix_change": 0.7879278197010201,
+  "z_rate_diff_level": 2.1370037267226185,
+  "z_gold_momentum": -0.6816259246625958,
+  "z_bitcoin_momentum": null
 }
