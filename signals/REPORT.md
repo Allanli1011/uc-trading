@@ -1,13 +1,13 @@
 # UC Paper-Trading Live Track
 
-_Last update_: `2026-12-25 02:23 UTC`
+_Last update_: `2026-12-26 02:12 UTC`
 
 ## Latest signal
 
 - **As-of close**: `2026-12-24 00:00:00` (close = `6.7052`)
 - **Effective trading day**: `2026-12-25 00:00:00`
-- **Composite signal**: `+0.7208`
-- **Target position**: `+0.6510`  (LONG)
+- **Composite signal**: `+0.7862`
+- **Target position**: `+0.7328`  (LONG)
 - **In market**: `True`
 - **Deadband**: threshold=`0.2`, mode=`soft`
 
